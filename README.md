@@ -252,8 +252,6 @@ Open **http://localhost:5173** and drop in your first bill. 🦥
 
 ## 🤝 Contributing
 
-Contributions are welcome, especially during Hacktoberfest! 🎃
-
 1. Fork the repo
 2. Create a feature branch: `git checkout -b feat/amazing-idea`
 3. Commit your changes: `git commit -m "feat: add amazing idea"`
