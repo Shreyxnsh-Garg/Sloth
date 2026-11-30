@@ -1,0 +1,3 @@
+WATER UTILITY BILL
+Account: TEST-1042 Amount Due: ₹850 Payment Deadline: 30 October 2026 Status: Unpaid
+Please pay the amount by the deadline to avoid late fees.

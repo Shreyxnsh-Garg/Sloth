@@ -1,0 +1,8 @@
+WATER UTILITY DEPARTMENT
+Payment Receipt
+
+Account: TEST-1042
+Amount Paid: ₹850
+Payment Date: 23 October 2026
+Reference: TEST-PAY-01
+Statement: Payment received for the water utility account.
